@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Counter · VG1 IM</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main>
+<h1>Counter</h1>
+<section>
+  <output id="value">0</output>
+  <button type="button" onclick="plus()">+</button>
+  <button type="button" onclick="minus()">−</button>
+  <button type="button" onclick="resetCount()">Reset</button>
+</section>
+<p>Only “+” works so far. Open <b>app.js</b> in VS Code. Save your changes and refresh the page after each edit.</p>
+<ol>
+<li>Make “+” add 2 instead of 1.</li>
+<li>Use “+” as an example. Make “−” subtract 1.</li>
+<li>Make “Reset” set the number back to zero.</li>
+</ol>
+<p><b>Test:</b> press +, +, −, Reset. You should see 2 → 4 → 3 → 0.</p>
+<details><summary>Hint</summary><p>Each button needs two lines: change <code>count</code>, then call <code>show();</code> to display the number.</p></details>
+<p>Bonus: stop “−” from going below zero.</p>
+</main>
+<script src="app.js"></script>
+</body>
+</html>

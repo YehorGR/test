@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="uk">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Лічильник · VG1 IM</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main>
+<h1>Лічильник</h1>
+<section>
+  <output id="value">0</output>
+  <button type="button" onclick="plus()">+</button>
+  <button type="button" onclick="minus()">−</button>
+  <button type="button" onclick="resetCount()">Скинути</button>
+</section>
+<p>Зараз працює лише «+». Відкрий <b>app.js</b> у VS Code. Після кожної зміни збережи файл і онови сторінку.</p>
+<ol>
+<li>Зміни крок кнопки «+» з 1 на 2.</li>
+<li>Зроби «−» за зразком «+». Треба віднімати 1.</li>
+<li>Зроби «Скинути»: поверни число до нуля.</li>
+</ol>
+<p><b>Перевірка:</b> натисни +, +, −, Скинути. Має бути 2 → 4 → 3 → 0.</p>
+<details><summary>Підказка</summary><p>У кожній кнопці два рядки: спочатку змінюєш <code>count</code>, потім викликаєш <code>show();</code>, щоб побачити число.</p></details>
+<p>Бонус: зроби так, щоб «−» не опускав число нижче нуля.</p>
+</main>
+<script src="app.js"></script>
+</body>
+</html>
